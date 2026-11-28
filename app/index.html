@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Black Friday, Checked. — 24 real deals, verified today</title>
+<meta name="description" content="A Black Friday deal finder with real prices, checked by hand on Friday 27 November 2026 at Amazon, Best Buy, Walmart and Target — with an honest verdict on every deal.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23c2271c'/%3E%3Ctext x='16' y='23' font-family='monospace' font-size='20' font-weight='bold' fill='%23fff' text-anchor='middle'%3E%25%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="masthead">
+  <div class="masthead-inner">
+    <p class="kicker">BLACK FRIDAY · FRIDAY 27 NOVEMBER 2026 · PRICES CHECKED TODAY</p>
+    <h1>Black Friday,<br><span class="checked-word">Checked.</span></h1>
+    <p class="lede">Twenty-four real deals from Amazon, Best Buy, Walmart and Target — every price
+    checked by hand today, with an honest verdict on each one. No inflated "was" prices,
+    no affiliate noise, no deal that wasn't actually live.</p>
+    <p id="checked-line" class="checked-line"></p>
+  </div>
+</header>
+
+<main>
+  <section id="summary" class="summary" aria-label="Deal summary"></section>
+
+  <section class="filters" aria-label="Find a deal">
+    <div class="search-row">
+      <label class="search-label" for="search">Search deals</label>
+      <input id="search" type="search" placeholder="Try “headphones”, “iPad”, “TV”…" autocomplete="off">
+      <label class="sort-label" for="sort">Sort by</label>
+      <select id="sort">
+        <option value="best" selected>Best verdict first</option>
+        <option value="discount">Biggest discount</option>
+        <option value="savings">Biggest saving ($)</option>
+        <option value="price-low">Lowest price</option>
+        <option value="price-high">Highest price</option>
+      </select>
+    </div>
+    <div class="chip-group" id="cat-chips" aria-label="Filter by category"></div>
+    <div class="chip-group" id="store-chips" aria-label="Filter by store"></div>
+    <div class="chip-group" id="disc-chips" aria-label="Filter by discount"></div>
+  </section>
+
+  <p id="result-count" class="result-count" aria-live="polite"></p>
+  <section id="deal-list" class="deal-list" aria-label="Deals"></section>
+
+  <section class="method">
+    <h2>How a deal earns its verdict</h2>
+    <ul class="verdict-key">
+      <li><span class="verdict verdict-lowest">Lowest ever</span> — a named source says this is the lowest price ever recorded for it.</li>
+      <li><span class="verdict verdict-deep">Deep cut</span> — 50% or more off the usual price.</li>
+      <li><span class="verdict verdict-solid">Solid deal</span> — 25–49% off.</li>
+      <li><span class="verdict verdict-fair">Fair deal</span> — 10–24% off.</li>
+      <li><span class="verdict verdict-modest">Modest cut</span> — under 10% off. A real cut, but not the bargain the banner implies.</li>
+    </ul>
+    <p>Every deal on this page lists the store, the sale price, the usual price, the time it was
+    checked and the source that confirmed it. "Usual price" is the store's own comparable value
+    where one exists. Click any deal for the full check: price, source, and what to watch for.
+    Nothing here is an ad, and no store paid for a place.</p>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <p><strong>Black Friday, Checked.</strong> — built for make.fun's "Build the best real Black Friday deal finder" bounty.</p>
+  <p>Prices were checked Fri, Nov 27, 2026 · 6:45 PM CST. They can change or sell out within hours —
+  open the store link and confirm the price before you buy. Store links open the store's own site.</p>
+  <p class="small">All 24 deals were verified on the store's own product page or in a named deals source
+  (Best Buy, Target, Walmart, The Shortcut, CNN Underscored, PopSci, 9to5Toys, The Espresso Report).
+  If a price could not be verified, the deal was left out.</p>
+</footer>
+
+<script type="module" src="main.js"></script>
+</body>
+</html>
